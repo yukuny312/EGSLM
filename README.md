@@ -1,4 +1,4 @@
-# EGSLM: manuscript-based PyTorch reproduction
+# EGSLM: Evidence-Gated Slot Learning for Longitudinal Medical Imaging Prognosis
 
 ## Run
 ```bash
